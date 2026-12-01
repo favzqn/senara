@@ -50,6 +50,14 @@
   font-size: 3rem;
 }
 
+.thumbnail-placeholder img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .card-hover:focus-visible,
 .play-btn:focus-visible {
   outline: 2px solid #4F46E5;

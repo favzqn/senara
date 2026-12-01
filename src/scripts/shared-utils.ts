@@ -59,15 +59,18 @@ export function createStoryCard(story: StoryBasic, options: { showDescription?: 
   card.className = `card-hover bg-white rounded-2xl overflow-hidden border border-[#E2E8F0] shadow-sm flex flex-col h-full ${isComingSoon ? 'opacity-75' : ''}`;
 
   const playSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21"/></svg>';
-  const clockSvg = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>';
-  const penSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.828 2.828 0 114 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>';
-  const categorySvg = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>';
-  const comingSoonSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>';
-  const startHereSvg = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2z"/></svg>';
+  const clockSvg = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>';
+  const penSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 3a2.828 2.828 0 114 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>';
+  const categorySvg = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>';
+  const comingSoonSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>';
+  const startHereSvg = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2z"/></svg>';
 
   const storyTitle = t(`stories.${story.id}.title`) !== `stories.${story.id}.title` ? t(`stories.${story.id}.title`) : story.title;
   const storyDesc = t(`stories.${story.id}.description`) !== `stories.${story.id}.description` ? t(`stories.${story.id}.description`) : story.description;
   const storyInitial = storyTitle.charAt(0).toUpperCase();
+
+  // ponytail: only one published story has real scene art; coming-soon cards stay flat + initial
+  const sceneSrc: string = story.status === 'published' ? '/monogatari/assets/scenes/1.jpg' : '';
 
   const comingSoonLabel = t('story.comingSoon') || getText('story.comingSoon', 'Coming Soon');
   const playLabel = (t('story.playNow') || getText('story.play', 'Play')).replace(' \u2192', '');
@@ -85,13 +88,13 @@ export function createStoryCard(story: StoryBasic, options: { showDescription?: 
 
   card.innerHTML = `
     <div class="thumbnail-placeholder h-48 w-full relative">
-      <span class="text-4xl font-bold text-[#4F46E5] opacity-30" style="font-family: 'Crimson Pro', serif;">${storyInitial}</span>
-      ${isComingSoon ? `<div class="absolute inset-0 flex items-center justify-center bg-black/30 backdrop-blur-sm"><span class="text-white font-bold text-lg">${comingSoonLabel}</span></div>` : ''}
+      ${sceneSrc ? `<img src="${sceneSrc}" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover">` : `<span class="text-4xl font-semibold text-[#94A3B8]" style="font-family: 'Crimson Pro', serif;">${storyInitial}</span>`}
+      ${isComingSoon ? `<div class="absolute inset-0 flex items-center justify-center bg-black/30 backdrop-blur-sm"><span class="text-white font-semibold text-lg">${comingSoonLabel}</span></div>` : ''}
       ${story.difficulty === 'Beginner' && !isComingSoon ? `<div class="absolute top-3 left-3 bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-semibold inline-flex items-center gap-1">${startHereSvg} ${startHereLabel}</div>` : ''}
     </div>
     <div class="p-6 flex flex-col flex-1">
       <div class="flex items-start justify-between gap-2 mb-2">
-        <h3 class="text-xl font-bold text-[#0F172A] flex-1">${storyTitle}</h3>
+        <h3 class="text-xl font-semibold text-[#0F172A] flex-1">${storyTitle}</h3>
         ${isComingSoon ? `<span class="text-xs font-semibold bg-indigo-100 text-indigo-900 px-2 py-1 rounded whitespace-nowrap">${comingSoonLabel}</span>` : ''}
       </div>
       ${showDescription ? `<p class="text-[#64748B] text-sm mb-3">${storyDesc}</p>` : ''}
