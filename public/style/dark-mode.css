@@ -734,6 +734,23 @@ html.dark {
     background: #1E293B;
   }
 
+  .page-header h1 {
+    color: #F1F5F9;
+  }
+
+  /* Text that had no dark counterpart (was invisible near-black on dark) */
+  .cost-bar-name {
+    color: #F1F5F9;
+  }
+
+  .social-section h3 {
+    color: #F1F5F9;
+  }
+
+  .feature-content h3 {
+    color: #F1F5F9;
+  }
+
   .about-header {
     background: #1E293B;
   }
