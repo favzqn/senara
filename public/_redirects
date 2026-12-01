@@ -1,0 +1,10 @@
+# Legacy pre-Astro URLs (301 = keep link equity)
+/koleksi /collection/ 301
+/tim /about/?tab=team 301
+/kontak.html /contact/ 301
+/collection.html /collection/ 301
+/story.html /story/ 301
+/about.html /about/ 301
+/contact.html /contact/ 301
+/faq.html /faq/ 301
+/safety.html /safety/ 301

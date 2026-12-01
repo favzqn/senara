@@ -1230,5 +1230,10 @@
     "ctaTitle": "Want to Join?",
     "ctaDesc": "We're always looking for people to contribute as writers, illustrators, editors, and beyond.",
     "ctaButton": "See How to Contribute"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "message": "The page you are looking for does not exist or has moved.",
+    "home": "Go home"
   }
 }

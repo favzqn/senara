@@ -18,6 +18,7 @@ Senara is a free, nonprofit interactive story platform built as a static website
 | `npm run watch:css` | Watch + rebuild Tailwind |
 | `npm run preview` | Preview production build |
 | `npm run serve` | Serve dist/ on port 8080 |
+| `npx wrangler pages deploy dist --project-name senara` | Deploy to Cloudflare Pages |
 
 ## Architecture
 

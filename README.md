@@ -96,6 +96,14 @@ npm run build:css
 npm run build
 ```
 
+## Deploy
+
+Static site on [Cloudflare Pages](https://pages.cloudflare.com):
+
+- **CI:** push to `main` builds and deploys via GitHub Actions — requires repo secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`
+- **Manual:** `npx wrangler pages deploy dist --project-name senara --branch main`
+- Live at https://senara.pages.dev — point the `senara.id` CNAME at `senara.pages.dev` in Cloudflare DNS
+
 ## Project Structure
 
 ```
@@ -105,7 +113,7 @@ senara/
 │   ├── components/         # Navbar, Footer, SEO
 │   ├── scripts/            # Client-side TypeScript
 │   ├── styles/             # CSS (10 files)
-│   ├── data/               # Story/category/channel data
+│   ├── data/               # Story/category data
 │   ├── i18n/               # Translations (id, en)
 │   └── layouts/            # BaseLayout.astro
 │

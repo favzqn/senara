@@ -1,5 +1,5 @@
 # Cache Control Headers for Senara
-# Works with Wasmer, Netlify, Cloudflare Pages, Vercel
+# Cloudflare Pages (also works with Netlify/Vercel)
 
 # HTML pages - never cache aggressively (always revalidate)
 /
@@ -8,11 +8,6 @@
   Expires: 0
 
 /collection/
-  Cache-Control: no-cache, no-store, must-revalidate
-  Pragma: no-cache
-  Expires: 0
-
-/tv/
   Cache-Control: no-cache, no-store, must-revalidate
   Pragma: no-cache
   Expires: 0
@@ -62,31 +57,31 @@
   Pragma: no-cache
   Expires: 0
 
-/for-organizations/
-  Cache-Control: no-cache, no-store, must-revalidate
-  Pragma: no-cache
-  Expires: 0
-
 /offline/
   Cache-Control: no-cache, no-store, must-revalidate
   Pragma: no-cache
   Expires: 0
 
-# CSS files - cache with revalidation
+/404
+  Cache-Control: no-cache, no-store, must-revalidate
+  Pragma: no-cache
+  Expires: 0
+
+# CSS/JS/data/assets - cache with revalidation
 /style/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
-# JS files - cache with revalidation
 /js/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
-# Data files - cache with revalidation
 /data/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
-# Static assets - moderate cache
 /assets/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/static/*
+  Cache-Control: public, max-age=31536000, immutable
 
 /favicon.ico
   Cache-Control: public, max-age=86400

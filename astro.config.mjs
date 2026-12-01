@@ -4,12 +4,12 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://senara.id',
   output: 'static',
-  // 'ignore': Wasmer Edge308-redirects bare /story and strips the query
-  // string, so internal links MUST be /story/?id=X (see story-links.test.ts).
-  // 'never' would make dev server interstitial that exact URL.
+  // 'ignore': serve both /story and /story/ so the canonical query-link form
+  // (/story/?id=X, enforced by story-links.test.ts) works in dev too, without
+  // relying on host redirect behavior for bare paths.
   trailingSlash: 'ignore',
   build: {
-    assets: '_assets',
+    assets: 'static',
   },
   integrations: [sitemap()],
 });

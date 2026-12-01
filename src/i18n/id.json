@@ -1230,5 +1230,10 @@
     "ctaTitle": "Ingin Bergabung?",
     "ctaDesc": "Kami selalu mencari orang-orang yang ingin berkontribusi, baik sebagai penulis, ilustrator, editor, atau dalam peran lainnya.",
     "ctaButton": "Lihat Cara Berkontribusi"
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "message": "Halaman yang kamu cari tidak ada atau sudah dipindah.",
+    "home": "Ke Beranda"
   }
 }

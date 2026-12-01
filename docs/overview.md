@@ -18,7 +18,7 @@ Nonprofit Indonesian educational platform that teaches life topics (mental healt
 | Analytics | Umami (privacy-focused, no cookies) |
 | Fonts | Inter (UI) + Nunito (headings) via Google Fonts |
 | PWA | service-worker.js + manifest.json |
-| Hosting | Netlify / Cloudflare Pages / Vercel / Wasmer |
+| Hosting | Cloudflare Pages |
 
 ## Design System
 

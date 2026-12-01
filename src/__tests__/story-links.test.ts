@@ -5,10 +5,10 @@ import { join } from 'path';
 /**
  * Internal query-link URL validation.
  *
- * Wasmer Edge 308-redirects a bare directory path to a trailing slash and
- * strips the query string in the process, so /story?id=X and
- * /collection?category=Y lose their params. Query links MUST use a trailing
- * slash: /story/?id=X, /collection/?category=Y.
+ * Query links MUST use a trailing slash: /story/?id=X, /collection/?category=Y.
+ * Bare /story?id=X relies on the host redirecting /story -> /story/ while
+ * preserving the query string; Wasmer Edge strips it, and relying on host
+ * redirect behavior at all is fragile. One canonical form works everywhere.
  * @see https://github.com/favzqn/senara/pull/6
  */
 
