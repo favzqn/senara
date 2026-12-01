@@ -1580,7 +1580,7 @@ h1, h2, h3, h4, h5, h6 {
   background: rgba(15, 23, 42, 0.94);
   backdrop-filter: blur(12px);
   padding: 0;
-  min-height: 120px;
+  min-height: 96px;
   z-index: 3;
   cursor: pointer;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
