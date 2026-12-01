@@ -13,27 +13,24 @@ Senara is a free, nonprofit interactive story platform built as a static website
 | Command | Purpose |
 |---------|---------|
 | `npm run dev` | Start Astro dev server |
-| `npm run build` | Full build (fetch videos + build CSS + astro build) |
+| `npm run build` | Full build (build CSS + astro build) |
 | `npm run build:css` | Rebuild Tailwind CSS |
 | `npm run watch:css` | Watch + rebuild Tailwind |
 | `npm run preview` | Preview production build |
 | `npm run serve` | Serve dist/ on port 8080 |
-| `npm run fetch:videos` | Fetch YouTube video data |
 
 ## Architecture
 
-### Pages (14 Astro pages in `src/pages/`)
+### Pages (12 Astro pages in `src/pages/`)
 - `index.astro` — Landing page with VN demo, featured stories, categories, CTA
 - `collection.astro` — Story browser with filters, search, sort
 - `story.astro` — VN player (Monogatari engine)
 - `about.astro` — Multi-tab: Story, Approach, Team, Contribute
-- `tv.astro` — YouTube video library (curated educational channels)
 - `faq.astro` — FAQ with search + category filters
 - `contact.astro` — Contact form info
 - `donate.astro` — Donation transparency
 - `safety.astro` — Mental health resources + hotlines
 - `privacy.astro`, `terms.astro`, `accessibility.astro` — Legal
-- `for-organizations.astro` — Partnership info
 - `offline.astro` — Offline fallback (service worker)
 
 ### Components (`src/components/`)
@@ -42,16 +39,14 @@ Senara is a free, nonprofit interactive story platform built as a static website
 - `SEO.astro` — JSON-LD structured data, Open Graph meta
 
 ### Scripts (`src/scripts/`)
-- `i18n.ts` — i18n system (3 languages: id, en, ja)
+- `i18n.ts` — i18n system (2 languages: id, en)
 - `dark-mode.ts` — Dark mode toggle with localStorage
 - `shared-utils.ts` — Shared functions: `createStoryCard()`, `t()`, `getText()`
 - `home-page.ts` — Landing page logic
 - `collection-page.ts` — Collection page filters/sort/search
 - `story-page.ts` — Story detail page
-- `video-library.ts` — TV page video library
 - `vn-demo.ts` — Lightweight VN demo on landing page
 - `config.ts` — Configuration
-- `fetch-videos.ts` — YouTube data fetcher
 
 ### Styles (`src/styles/`)
 - `home.css` — Base styles: nav, hero, footer, buttons, cards, VN demo
@@ -59,7 +54,6 @@ Senara is a free, nonprofit interactive story platform built as a static website
 - `collection.css` — Collection page filters, grid, cards
 - `story-cards.css` — Story card styles
 - `story.css` — VN player styles
-- `tv.css` — TV page styles
 - `about.css` — About page tabs, sections, cards
 - `safety.css` — Safety page styles + dark mode
 - `dark-mode.css` — Dark mode overrides
@@ -68,12 +62,10 @@ Senara is a free, nonprofit interactive story platform built as a static website
 ### Data (`src/data/`)
 - `stories.ts` — Story metadata (title, description, category, difficulty, etc.)
 - `categories.ts` — Category definitions
-- `tv-channels.ts` — YouTube channel data + hero configs
 
 ### i18n (`src/i18n/`)
 - `id.json` — Indonesian translations (default)
 - `en.json` — English translations
-- `ja.json` — Japanese translations
 
 ### Layouts (`src/layouts/`)
 - `BaseLayout.astro` — Base HTML layout with head, fonts, analytics
@@ -81,10 +73,6 @@ Senara is a free, nonprofit interactive story platform built as a static website
 ### VN Stories (Monogatari engine in `public/monogatari/`)
 - `stories/pahlawan-kesehatan-mental/` — Mental Health Hero (5 chapters, voice acted)
 - `stories/teman-baru-di-kelas-8b/` — New Friend in Class 8B (8 chapters)
-- `stories/digital-literacy-navigator/` — Digital Literacy (1 chapter, coming-soon)
-- `stories/dompet-kosong-mimpi-penuh/` — Financial Literacy (1 chapter, coming-soon)
-- `stories/komunikasi-resolusi-konflik/` — Communication (1 chapter, coming-soon)
-- `stories/misi-nol-sampah`` — Environmental Awareness (1 chapter, coming-soon)
 - `js/story-loader.js` — Story loader with STORY_CONFIG
 - `assets/scenes/` — Scene background images
 
@@ -111,7 +99,7 @@ HTML uses `data-i18n` attributes for text, `data-i18n-html` for HTML content:
 JS uses `t(key)` or `getText(key, fallback)`.
 
 ### Dark Mode Pattern
-CSS uses `@media (prefers-color-scheme: dark)` with `html:not(.light)` AND `html.dark` selectors. All overrides use `!important` because page CSS files load after `dark-mode.css`.
+Dark theme = one `html.dark` block in `dark-mode.css`, loaded LAST in BaseLayout (after page CSS and the styles slot) so nested `html.dark` rules win on specificity alone. No `!important` except on `[style*=...]` rules that must beat inline styles.
 
 ### Scroll Reveal Pattern
 ```ts
@@ -125,19 +113,19 @@ CSS in `pages.css`: `.reveal { opacity: 0; transform: translateY(20px); }` → `
 1. **No emojis as icons** — Use inline SVGs (Lucide/Heroicons style)
 2. **All clickable elements need `cursor: pointer`**
 3. **All interactive elements need `:focus-visible` states**
-4. **Dark mode overrides need `!important`** (specificity issue)
+4. **`dark-mode.css` must stay the last stylesheet** in BaseLayout — that is what makes dark overrides win; never add `!important` back
 5. **Tailwind utilities for layout, custom CSS for components**
-6. **3 languages: id (default), en, ja** — all content must be translatable
-7. **Service worker precache** must be updated when adding new files
+6. **2 languages: id (default), en** — all content must be translatable
+7. **Service worker has no URL list** — pages/assets cache on first use (stale-while-revalidate); only touch it to change strategy
 
 ## File Size Budget
 - `tailwind.min.css`: ~22KB (built from CDN 300KB)
-- `dark-mode.css`: ~2800 lines (largest CSS file)
+- `dark-mode.css`: ~1560 lines (largest CSS file)
 - `home.css`: ~1650 lines
 - Each locale JSON: ~1200 lines
 
 ## Common Pitfalls
-- `dark-mode.css` loads before page CSS → must use `!important`
+- `dark-mode.css` loads before page CSS → dark rules lose; keep it last in BaseLayout
 - YouTube embeds fail on `file://` → redirect to YouTube.com
 - `data-i18n` with HTML content → use `data-i18n-html` instead
 - Middle dot character `·` (U+00B7) renders as `�` in some terminals → use `|` instead

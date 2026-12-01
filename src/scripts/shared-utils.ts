@@ -31,8 +31,6 @@ interface StoryBasic {
   status: string;
   difficulty?: string;
   duration?: number;
-  rating?: number;
-  plays?: number;
   featured?: boolean;
   thumbnail?: string;
   series?: string;
@@ -113,19 +111,19 @@ export function createStoryCard(story: StoryBasic, options: { showDescription?: 
         })() : ''}
         <div class="grid grid-cols-3 gap-2 text-xs">
           <div class="p-2 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0]">
-            <p class="text-[0.65rem] uppercase tracking-wide text-[#94A3B8]">${getText('story.level', 'Level')}</p>
+            <p class="text-[0.75rem] text-[#94A3B8]">${getText('story.level', 'Level')}</p>
             <p class="text-sm font-semibold text-[#0F172A]">${difficultyLabel}</p>
           </div>
           <div class="p-2 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0]">
-            <p class="text-[0.65rem] uppercase tracking-wide text-[#94A3B8]">${getText('story.duration', 'Duration')}</p>
+            <p class="text-[0.75rem] text-[#94A3B8]">${getText('story.duration', 'Duration')}</p>
             <p class="text-sm font-semibold text-[#0F172A] inline-flex items-center gap-1">${clockSvg} ${story.duration} ${getText('story.min', 'min')}</p>
           </div>
           <div class="p-2 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0]">
-            <p class="text-[0.65rem] uppercase tracking-wide text-[#94A3B8]">${getText('story.age', 'Age')}</p>
+            <p class="text-[0.75rem] text-[#94A3B8]">${getText('story.age', 'Age')}</p>
             <p class="text-sm font-semibold text-[#0F172A]">${story.age}</p>
           </div>
         </div>
-        ${story.scriptBy ? `<div class="flex items-center gap-3 bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl px-3 py-2 text-xs"><div class="text-[#6366F1]">${penSvg}</div><div><p class="text-[0.65rem] uppercase tracking-wide text-[#94A3B8]">${getText('story.scriptBy', 'Script by')}</p><p class="text-sm font-semibold text-[#0F172A]">${story.scriptBy}</p></div></div>` : ''}
+        ${story.scriptBy ? `<div class="flex items-center gap-3 bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl px-3 py-2 text-xs"><div class="text-[#6366F1]">${penSvg}</div><div><p class="text-[0.75rem] text-[#94A3B8]">${getText('story.scriptBy', 'Script by')}</p><p class="text-sm font-semibold text-[#0F172A]">${story.scriptBy}</p></div></div>` : ''}
         <div class="pt-1">
           ${isComingSoon
             ? `<button class="play-btn w-full py-3 rounded-lg font-semibold text-center opacity-50 cursor-not-allowed" disabled>${comingSoonSvg} ${comingSoonLabel}</button>`

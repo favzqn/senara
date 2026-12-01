@@ -14,16 +14,6 @@ interface Testimonial {
 
 let featuredStoriesData: Story[] = [];
 
-const CATEGORY_STYLES: Record<string, { gradient: string; color: string }> = {
-  'mind-emotions': { gradient: 'linear-gradient(135deg, #EDE9FE 0%, #DDD6FE 50%, #C4B5FD 100%)', color: '#7C3AED' },
-  'self-awareness-identity': { gradient: 'linear-gradient(135deg, #D1FAE5 0%, #A7F3D0 50%, #6EE7B7 100%)', color: '#059669' },
-  'relationships-social': { gradient: 'linear-gradient(135deg, #FCE7F3 0%, #FBCFE8 50%, #F9A8D4 100%)', color: '#DB2777' },
-  'digital-life-online': { gradient: 'linear-gradient(135deg, #DBEAFE 0%, #BFDBFE 50%, #93C5FD 100%)', color: '#2563EB' },
-  'college-work-adulthood': { gradient: 'linear-gradient(135deg, #FEF3C7 0%, #FDE68A 50%, #FCD34D 100%)', color: '#D97706' },
-  'social-issues': { gradient: 'linear-gradient(135deg, #CCFBF1 0%, #99F6E4 50%, #5EEAD4 100%)', color: '#0D9488' },
-  'money-young-adult-life': { gradient: 'linear-gradient(135deg, #FEE2E2 0%, #FECACA 50%, #FCA5A5 100%)', color: '#DC2626' },
-};
-
 function createFeaturedCard(story: Story, index: number = 0): HTMLAnchorElement {
   const isComingSoon: boolean = story.status === 'coming-soon';
   const isFirst: boolean = index === 0;
@@ -40,9 +30,8 @@ function createFeaturedCard(story: Story, index: number = 0): HTMLAnchorElement 
   const storyDesc: string = t(`stories.${story.id}.description`) || story.description;
   const storyInitial: string = storyTitle.charAt(0).toUpperCase();
 
-  const categoryStyle = CATEGORY_STYLES[story.category];
-  const gradient: string = categoryStyle?.gradient || 'linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%)';
-  const accentColor: string = categoryStyle?.color || '#4F46E5';
+  // ponytail: only one published story has real scene art; coming-soon cards stay flat + initial
+  const sceneSrc: string = story.status === 'published' ? '/monogatari/assets/scenes/1.jpg' : '';
 
   const card: HTMLAnchorElement = document.createElement('a');
   card.href = isComingSoon ? '#' : `/story/?id=${story.id}`;
@@ -52,16 +41,14 @@ function createFeaturedCard(story: Story, index: number = 0): HTMLAnchorElement 
     card.dataset.umamiEvent = `Featured play ${story.id}`;
   }
 
-  const starSvg: string = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';
-  const arrowSvg: string = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
-  const lockSvg: string = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>';
+  const arrowSvg: string = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
+  const lockSvg: string = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>';
 
   card.innerHTML = `
-    <div class="featured-card-visual" style="background:${gradient}">
-      <span class="featured-card-initial" style="color:${accentColor}">${storyInitial}</span>
-      ${isFirst && !isComingSoon ? `<span class="featured-card-badge">${starSvg} ${editorsPickLabel}</span>` : ''}
+    <div class="featured-card-visual">
+      ${sceneSrc ? `<img src="${sceneSrc}" alt="" loading="lazy">` : `<span class="featured-card-initial">${storyInitial}</span>`}
+      ${isFirst && !isComingSoon ? `<span class="featured-card-badge">${editorsPickLabel}</span>` : ''}
       ${isComingSoon ? `<span class="featured-card-badge featured-card-badge-soon">${comingSoonLabel}</span>` : ''}
-      ${story.rating ? `<span class="featured-card-rating">${starSvg} ${story.rating}</span>` : ''}
     </div>
     <div class="featured-card-body">
       <div class="featured-card-tags">
@@ -144,10 +131,6 @@ function setupFeaturedFilters(): void {
           if (aSoon !== bSoon) return aSoon - bSoon;
           return new Date(b.createdAt || 0).getTime() - new Date(a.createdAt || 0).getTime();
         });
-      } else if (filterValue === 'popular') {
-        filtered = [...featuredStoriesData].sort(
-          (a: Story, b: Story) => (b.plays || 0) - (a.plays || 0)
-        );
       } else if (filterValue === 'kids') {
         filtered = featuredStoriesData.filter((s: Story) => s.age && s.age.includes('5-8'));
       } else if (filterValue === 'teen') {
@@ -182,7 +165,7 @@ function renderCategories(): void {
     link.dataset.umamiEvent = `Home category ${category.title}`;
 
     link.innerHTML = `
-      <div class="chip-icon" style="background: ${category.color}">${category.icon}</div>
+      <div class="chip-icon">${category.icon}</div>
       <span class="chip-label">${category.title}</span>
     `;
 
@@ -329,7 +312,6 @@ function setupTestimonialSlider(): void {
 
   content.innerHTML = testimonials.map((t) => `
     <div class="testimonial-card">
-      <div class="testimonial-stars">\u2605\u2605\u2605\u2605\u2605</div>
       <p class="testimonial-quote">${t.quote}</p>
       <div style="display:flex;align-items:center;gap:0.75rem;margin-top:auto;">
         <div class="testimonial-avatar">${t.avatar}</div>

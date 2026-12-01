@@ -32,7 +32,7 @@ vi.mock('../scripts/i18n', () => {
       }
       return value;
     },
-    getCurrentLanguage: () => currentLang as 'id' | 'en' | 'ja',
+    getCurrentLanguage: () => currentLang as 'id' | 'en',
     setLanguage: vi.fn(),
     _setTestLanguage: (lang: string) => { currentLang = lang; },
   };

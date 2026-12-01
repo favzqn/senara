@@ -34,8 +34,6 @@ describe('data integrity - stories', () => {
       expect(s.duration).toBeGreaterThan(0);
       expect(typeof s.chapters).toBe('number');
       expect(s.chapters).toBeGreaterThan(0);
-      expect(typeof s.rating).toBe('number');
-      expect(typeof s.plays).toBe('number');
       expect(typeof s.featured).toBe('boolean');
       expect(typeof s.voiceActed).toBe('boolean');
       expect(typeof s.hasChoices).toBe('boolean');

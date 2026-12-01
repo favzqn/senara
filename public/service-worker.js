@@ -1,40 +1,16 @@
 'use strict';
 
-const CACHE_NAME = 'senara-v2.0.1';
-
-const PRECACHE = [
-  '/',
-  '/collection/',
-  '/tv/',
-  '/about/',
-  '/faq/',
-  '/story/',
-  '/contact/',
-  '/donate/',
-  '/safety/',
-  '/privacy/',
-  '/terms/',
-  '/accessibility/',
-  '/for-organizations/',
-  '/offline/',
-  '/style/home.css',
-  '/style/tailwind.min.css',
-  '/style/collection.css',
-  '/style/story-cards.css',
-  '/style/story.css',
-  '/style/tv.css',
-  '/style/about.css',
-  '/style/performance.css',
-  '/style/dark-mode.css',
-  '/style/pages.css',
-  '/style/safety.css',
-  '/manifest.json',
-];
+// Single cache for everything. No manual precache URL list: assets and pages
+// populate on first use, background revalidation picks up new deploys, and
+// bumping CACHE_NAME is only needed to force-evict old caches.
+const CACHE_NAME = 'senara-v3';
+const OFFLINE_URL = '/offline/';
 
 self.addEventListener('install', event => {
   self.skipWaiting();
+  // Only the offline fallback is guaranteed at install time.
   event.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(PRECACHE))
+    caches.open(CACHE_NAME).then(cache => cache.add(OFFLINE_URL))
   );
 });
 
@@ -68,16 +44,24 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Hashed assets, CSS, images: cache-first (content-addressed, immutable).
+  // Hashed assets, CSS, images: stale-while-revalidate. First visit offline
+  // fetches and caches; later visits serve from cache and refresh in the
+  // background, so a deploy propagates without bumping CACHE_NAME.
   event.respondWith(
     caches.match(request).then(cached => {
-      if (cached) return cached;
-      return fetch(request).then(response => {
-        if (!response || response.status !== 200 || response.type !== 'basic') return response;
-        const clone = response.clone();
-        caches.open(CACHE_NAME).then(cache => cache.put(request, clone));
+      const refresh = fetch(request).then(response => {
+        if (response && response.status === 200 && response.type === 'basic') {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(request, clone));
+        }
         return response;
-      }).catch(() => new Response('Offline', { status: 503 }));
+      }).catch(() => cached);
+
+      if (cached) {
+        event.waitUntil(refresh);
+        return cached;
+      }
+      return refresh;
     })
   );
 });

@@ -7,7 +7,6 @@
   "nav": {
     "home": "Beranda",
     "collection": "Koleksi",
-    "tv": "Senara TV",
     "about": "Tentang",
     "approach": "Pendekatan",
     "faq": "FAQ",
@@ -24,7 +23,7 @@
     "contribTitle": "Kontribusi & Kemitraan",
     "contribDesc": "Ingin berkontribusi sebagai relawan atau berkolaborasi sebagai organisasi? Kunjungi halaman khusus kami.",
     "contribButton": "Lihat Peluang",
-    "responseNote": "⏱Kami biasanya membalas dalam 2-3 hari kerja. Untuk pertanyaan umum, cek juga halaman <a href='/faq' style='color: #d97706; text-decoration: underline;'>FAQ</a> kami.",
+    "responseNote": "Kami biasanya membalas dalam 2-3 hari kerja. Untuk pertanyaan umum, cek juga halaman <a href='/faq' style='color: #4F46E5; text-decoration: underline;'>FAQ</a> kami.",
     "socialTitle": "Ikuti Perkembangan Senara",
     "socialLinks": {
       "trakteer": "Trakteer",
@@ -84,7 +83,7 @@
         "title": "5. Disclaimer",
         "highlight": "<strong>Penting:</strong> Senara bukan pengganti layanan profesional. Konten kami bertujuan untuk meningkatkan literasi dan kesadaran, bukan untuk mendiagnosis, mengobati, atau memberikan nasihat profesional.",
         "mentalTitle": "Konten Kesehatan Mental",
-        "mentalBody": "Cerita bertopik kesehatan mental dimaksudkan untuk edukasi. Jika kamu mengalami masalah kesehatan mental, hubungi profesional yang berkualifikasi. Lihat halaman <a href='/safety' style='color: #d97706;'>Keselamatan</a> untuk daftar layanan bantuan.",
+        "mentalBody": "Cerita bertopik kesehatan mental dimaksudkan untuk edukasi. Jika kamu mengalami masalah kesehatan mental, hubungi profesional yang berkualifikasi. Lihat halaman <a href='/safety' style='color: #4F46E5;'>Keselamatan</a> untuk daftar layanan bantuan.",
         "accuracyTitle": "Akurasi Informasi",
         "accuracyBody": "Kami berusaha menyajikan informasi yang akurat dan terkini, namun tidak menjamin bebas dari kesalahan. Jika kamu menemukan ketidakakuratan, silakan hubungi kami."
       },
@@ -107,7 +106,7 @@
       "contact": {
         "title": "8. Hubungi Kami",
         "body": "Jika kamu memiliki pertanyaan tentang syarat dan ketentuan ini, silakan hubungi kami:",
-        "email": "Email: <a href='mailto:hi@senara.id' style='color: #d97706;'>hi@senara.id</a>"
+        "email": "Email: <a href='mailto:hi@senara.id' style='color: #4F46E5;'>hi@senara.id</a>"
       }
     }
   },
@@ -445,7 +444,7 @@
     ],
     "supportTitle": "Kamu Tidak Sendirian",
     "supportBody1": "Apapun yang sedang kamu alami, ada orang-orang yang peduli dan siap membantu. Jangan ragu untuk menjangkau.",
-    "supportBody2": "Jika kamu merasa ada konten di Senara yang berpotensi berbahaya atau perlu diperbaiki, silakan <a href='/contact' style='color: #047857; text-decoration: underline;'>hubungi kami</a>. Kami sangat menghargai masukanmu."
+    "supportBody2": "Jika kamu merasa ada konten di Senara yang berpotensi berbahaya atau perlu diperbaiki, silakan <a href='/contact' style='color: #4F46E5; text-decoration: underline;'>hubungi kami</a>. Kami sangat menghargai masukanmu."
   },
   "privacy": {
     "title": "Kebijakan Privasi",
@@ -521,219 +520,17 @@
       "contact": {
         "title": "8. Hubungi Kami",
         "body": "Jika kamu memiliki pertanyaan tentang kebijakan privasi ini atau bagaimana kami menangani data, silakan hubungi kami:",
-        "email": "Email: <a href='mailto:hi@senara.id' style='color: #d97706;'>hi@senara.id</a>"
+        "email": "Email: <a href='mailto:hi@senara.id' style='color: #4F46E5;'>hi@senara.id</a>"
       }
     }
   },
-  "partner": {
-    "title": "Untuk Organisasi & Komunitas",
-    "subtitle": "Bagaimana sekolah, NGO, dan komunitas bisa menggunakan Senara.",
-    "intro": "Senara dirancang untuk bisa digunakan oleh siapa saja, termasuk organisasi yang ingin menyampaikan pesan penting lewat cerita interaktif. Berikut panduan bagaimana berbagai jenis organisasi bisa memanfaatkan platform kami.",
-    "audienceTitle": "Siapa yang Bisa Menggunakan?",
-    "audiences": {
-      "schools": {
-        "title": "Sekolah & Universitas",
-        "body": "Guru BK, dosen, atau unit kemahasiswaan yang ingin menyampaikan materi life skills dengan cara yang lebih engaging.",
-        "examplesTitle": "Contoh Penggunaan",
-        "examples": [
-          "Materi orientasi mahasiswa baru",
-          "Sesi konseling kelompok",
-          "Tugas refleksi mata kuliah"
-        ]
-      },
-      "ngo": {
-        "title": "NGO & Yayasan",
-        "body": "Organisasi yang fokus pada edukasi masyarakat, kesehatan mental, atau pemberdayaan komunitas.",
-        "examplesTitle": "Contoh Penggunaan",
-        "examples": [
-          "Program literasi kesehatan mental",
-          "Kampanye anti-stigma",
-          "Materi pelatihan relawan"
-        ]
-      },
-      "community": {
-        "title": "Komunitas & Kelompok",
-        "body": "Komunitas online/offline, kelompok pemuda, atau organisasi keagamaan yang ingin membahas topik penting.",
-        "examplesTitle": "Contoh Penggunaan",
-        "examples": [
-          "Ice breaker di pertemuan rutin",
-          "Diskusi kelompok tematik",
-          "Program KKN atau pengabdian"
-        ]
-      },
-      "company": {
-        "title": "Perusahaan & HR",
-        "body": "Tim HR atau L&D yang ingin menyampaikan materi wellbeing atau soft skills dengan pendekatan berbeda.",
-        "examplesTitle": "Contoh Penggunaan",
-        "examples": [
-          "Program employee wellbeing",
-          "Onboarding karyawan baru",
-          "Workshop soft skills"
-        ]
-      }
-    },
-    "useCasesTitle": "Cara Penggunaan",
-    "useCasesIntro": "Berikut beberapa skenario bagaimana organisasi bisa mengintegrasikan Senara:",
-    "useCases": [
-      {
-        "title": "Baca Bersama di Kelas/Workshop",
-        "body": "Tampilkan cerita di layar proyektor dan ajak peserta memilih bersama. Setiap pilihan menjadi bahan diskusi. Cocok untuk sesi 30-60 menit.",
-        "icon": ""
-      },
-      {
-        "title": "Tugas Mandiri + Refleksi",
-        "body": "Minta peserta membaca cerita secara mandiri, lalu tulis refleksi tentang pilihan yang mereka buat dan alasannya. Bagus untuk penugasan mingguan.",
-        "icon": ""
-      },
-      {
-        "title": "Pre-Workshop Primer",
-        "body": "Kirim link cerita sebelum workshop sebagai 'pemanasan'. Peserta datang dengan konteks yang sama dan siap untuk diskusi lebih dalam.",
-        "icon": ""
-      },
-      {
-        "title": "Perbandingan Jalur Cerita",
-        "body": "Bagi peserta jadi kelompok, masing-masing pilih jalur berbeda. Lalu bandingkan ending dan diskusikan kenapa hasilnya berbeda.",
-        "icon": ""
-      },
-      {
-        "title": "Assessment Informal",
-        "body": "Gunakan quiz dalam cerita sebagai pre/post assessment untuk mengukur pemahaman peserta tentang topik tertentu.",
-        "icon": ""
-      }
-    ],
-    "stepsTitle": "Cara Memulai",
-    "stepsIntro": "Tidak perlu registrasi atau izin khusus. Cukup ikuti langkah berikut:",
-    "steps": [
-      {
-        "title": "Pilih Cerita",
-        "body": "Jelajahi koleksi dan pilih cerita yang sesuai dengan topik program kamu."
-      },
-      {
-        "title": "Preview Dulu",
-        "body": "Baca cerita sendiri untuk memastikan kesesuaian dengan audiens."
-      },
-      {
-        "title": "Siapkan Diskusi",
-        "body": "Buat pertanyaan diskusi berdasarkan pilihan-pilihan dalam cerita."
-      },
-      {
-        "title": "Jalankan Sesi",
-        "body": "Bagikan link atau tampilkan di layar. Fasilitasi diskusi setelahnya."
-      }
-    ],
-    "benefitsTitle": "Kenapa Menggunakan Senara?",
-    "benefits": [
-      {
-        "title": "100% Gratis",
-        "body": "Tidak ada biaya lisensi atau langganan",
-        "icon": ""
-      },
-      {
-        "title": "Akses Mudah",
-        "body": "Cukup browser, tidak perlu install aplikasi",
-        "icon": ""
-      },
-      {
-        "title": "Engaging",
-        "body": "Format interaktif yang menarik perhatian",
-        "icon": ""
-      },
-      {
-        "title": "Pemicu Diskusi",
-        "body": "Pilihan dalam cerita jadi bahan obrolan",
-        "icon": ""
-      },
-      {
-        "title": "Aman",
-        "body": "Tidak perlu login, tidak ada data yang dikumpulkan",
-        "icon": ""
-      },
-      {
-        "title": "Konteks Lokal",
-        "body": "Cerita dengan latar dan karakter Indonesia",
-        "icon": ""
-      }
-    ],
-    "storiesTitle": "Cerita yang Cocok untuk Organisasi",
-    "storiesIntro": "Berikut beberapa cerita yang sering digunakan oleh organisasi:",
-    "storiesListTitle": "Rekomendasi Cerita",
-    "storyItems": [
-      {
-        "title": "Pahlawan Kesehatan Mental",
-        "desc": "Literasi kesehatan mental, mengenali gejala, mengurangi stigma",
-        "cta": "Lihat Cerita",
-        "category": "Mind & Emotions"
-      },
-      {
-        "title": "Teman Baru di Kelas 8B",
-        "desc": "Inklusi, bahasa isyarat BISINDO, empati dan persahabatan",
-        "cta": "Lihat Detail",
-        "category": "Relationships & Social"
-      },
-      {
-        "title": "Digital Literacy Navigator",
-        "desc": "Literasi digital, hoax, privasi, dan cyberbullying",
-        "cta": "Lihat Detail",
-        "category": "Digital Life & Online"
-      },
-      {
-        "title": "Dompet Kosong Mimpi Penuh",
-        "desc": "Literasi keuangan, anggaran, dan perencanaan masa depan",
-        "cta": "Lihat Detail",
-        "category": "Money & Young Adult Life"
-      },
-      {
-        "title": "Komunikasi & Resolusi Konflik",
-        "desc": "Komunikasi efektif, mendengarkan aktif, dan penyelesaian konflik",
-        "cta": "Lihat Detail",
-        "category": "Relationships & Social"
-      },
-      {
-        "title": "Misi Nol Sampah",
-        "desc": "Lingkungan, kerangka 5R, dan aksi iklim",
-        "cta": "Lihat Detail",
-        "category": "Social Issues"
-      }
-    ],
-    "storyTagPublished": "Published",
-    "storyTagComingSoon": "Segera Hadir",
-    "impactTitle": "Dampak Platform",
-    "impactSubtitle": "Senara memberikan dampak nyata dalam cara anak muda belajar life skills.",
-    "impactPlays": "1.250+",
-    "impactPlaysLabel": "Permainan Cerita",
-    "impactStories": "6",
-    "impactStoriesLabel": "Cerita Interaktif",
-    "impactLanguages": "3",
-    "impactLanguagesLabel": "Bahasa",
-    "impactCategories": "5",
-    "impactCategoriesLabel": "Kategori Life Skills",
-    "sdgTitle": "Selaras dengan Sustainable Development Goals PBB",
-    "sdg3": "Good Health & Well-Being",
-    "sdg4": "Quality Education",
-    "sdg10": "Reduced Inequalities",
-    "sdg16": "Peace, Justice & Strong Institutions",
-    "testimonialSectionTitle": "Apa Kata Organisasi",
-    "testimonialQuote": "\"Cerita interaktif membuat peserta lebih terlibat dibanding presentasi biasa. Mereka jadi lebih terbuka untuk diskusi karena sudah 'mengalami' situasinya lewat cerita.\"",
-    "testimonialCite": "Fasilitator Workshop Kesehatan Mental",
-    "testimonial2Quote": "\"Cerita ini sangat cocok untuk program edukasi kami. Peserta benar-benar terlibat dan banyak insight yang didapat.\"",
-    "testimonial2Cite": "Koordinator Program",
-    "testimonial2Org": "NGO Pendidikan Pemuda",
-    "testimonial3Quote": "\"Format interaktifnya membuat workshop kami lebih hidup. Sangat direkomendasikan untuk sesi awareness.\"",
-    "testimonial3Cite": "Pemimpin Workshop",
-    "testimonial3Org": "Pusat Kesehatan Komunitas",
-    "testimonialInvite": "Ingin berbagi pengalaman? Hubungi kami untuk menambahkan testimoni Anda.",
-    "ctaTitle": "Mari Berkolaborasi dengan Senara",
-    "ctaDesc": "Apakah Anda sekolah, NGO, atau perusahaan? Senara gratis dan siap untuk program Anda. Mari berkolaborasi menghadirkan edukasi life skills ke lebih banyak orang.",
-    "ctaPrimary": "Jelajahi Koleksi",
-    "ctaSecondary": "Hubungi Kami"
-  },
   "home": {
     "badge": "Gratis · Nonprofit · Tanpa Daftar",
-    "headline": "Masuk ke dalam cerita.<br><span class=\"text-[#4F46E5]\">Kamu menjalaninya.</span>",
+    "headline": "Masuk ke dalam cerita.<br>Kamu menjalaninya.",
     "subheadline": "Cerita interaktif tentang kesehatan mental, hubungan, uang, dan kehidupan, diceritakan melalui karakter yang terasa nyata. Pilihanmu menentukan ke mana cerita berjalan.",
     "ctaStart": "Mulai Cerita",
     "ctaLearnMore": "Lihat Cara Kerjanya",
-    "statLangs": "3 bahasa",
+    "statLangs": "2 bahasa",
     "statNoSignup": "Tanpa daftar",
     "free": "100% gratis",
     "communityNote": "Dibuat dengan hati oleh komunitas",
@@ -741,22 +538,22 @@
     "vnExplainer": "Apa itu Visual Novel?",
     "vnExplainerDesc": "Seperti komik interaktif. Kamu membaca cerita, membuat pilihan, dan setiap keputusan mengubah jalan ceritanya.",
     "problemLabel": "Masalahnya",
-    "problemTitle": "Topik yang paling penting<br>paling sulit dipelajari.",
+    "problemTitle": "Topik yang paling penting<br>paling sulit dipelajari",
     "problem1Title": "Kesehatan mental sering disalahpahami",
     "problem1Desc": "1 dari 5 remaja berjuang dengan kesehatan mental, tapi kebanyakan bingung harus mulai dari mana.",
     "problem2Title": "Buku teks terasa jauh",
     "problem2Desc": "Topik penting dikemas dalam format membosankan. Kamu baca, kamu lupa. Tidak ada yang menempel.",
     "problem3Title": "Konten bagus & gratis susah dicari",
     "problem3Desc": "Konten edukatif yang bagus terkunci di balik paywall. Konten gratis dangkal atau clickbait.",
-    "problemBridge": "Belajar tentang kehidupan bisa terasa seperti hidup di dalam cerita.",
+    "problemBridge": "Belajar tentang kehidupan bisa terasa seperti hidup di dalam cerita",
     "experienceLabel": "Pengalaman",
-    "experienceTitle": "Kenali karakternya, buat pilihanmu, dan belajar dengan mengalami.",
+    "experienceTitle": "Kenali karakternya, buat pilihanmu, dan belajar dengan mengalami",
     "whatTitle": "Apa itu Senara?",
     "whatDesc": "Senara adalah platform nonprofit yang mengajakmu menjelajahi berbagai topik lewat cerita interaktif.",
     "whatTagline": "Bukan sekadar membaca. Bukan hanya menonton.",
     "whatTaglineDesc": "Pengalaman terbaik hadir saat kamu ikut terlibat langsung dalam ceritanya.",
     "howLabel": "Cara Kerja",
-    "howTitle": "Tiga langkah. Tanpa ribet.",
+    "howTitle": "Tiga langkah. Tanpa ribet",
     "howSubtitle": "Tiga langkah mudah untuk mulai belajar lewat cerita.",
     "step1Label": "Langkah 1",
     "step1Title": "Pilih cerita",
@@ -774,10 +571,10 @@
     "playNow": "Mainkan Sekarang →",
     "comingSoon": "Dalam Pengembangan",
     "topicsLabel": "Topik",
-    "categoriesTitle": "Cerita tentang hal-hal yang benar-benar penting.",
+    "categoriesTitle": "Cerita tentang hal-hal yang benar-benar penting",
     "categoriesSubtitle": "Pilih kategori yang sesuai dengan minatmu.",
     "whyLabel": "Kenapa Ini Efektif",
-    "whyTitle": "Membaca itu pasif.<br>Cerita itu pengalaman.",
+    "whyTitle": "Membaca itu pasif.<br>Cerita itu pengalaman",
     "whySubtitle": "Format cerita interaktif yang membuat belajar lebih menyenangkan dan mudah diingat.",
     "traditionalLabel": "Belajar Tradisional",
     "trad1": "Baca buku teks, lupa seminggu kemudian",
@@ -797,8 +594,8 @@
     "adv3Title": "Belajar Kapan Saja",
     "adv3Desc": "Mainkan di mana saja, kapan saja",
     "ctaExplore": "Jelajahi Cerita",
-    "climaxTitle": "Cerita pertamamu sudah menunggu.",
-    "climaxDesc": "Tanpa daftar. Tanpa bayar. Pilih cerita dan langsung mulai.",
+    "climaxTitle": "Cerita pertamamu sudah menunggu",
+    "climaxDesc": "Tanpa daftar. Tanpa bayar. Pilih cerita dan langsung mulai",
     "climaxCta": "Jelajahi Cerita",
     "supportTitle": "Dukung Senara",
     "supportSubtitle": "Senara adalah nonprofit. Donasi membantu menjaga cerita tetap gratis untuk semua.",
@@ -820,7 +617,7 @@
     "orgLink": "Untuk Organisasi",
     "donationLink": "Transparansi Donasi",
     "demoLabel": "Coba Sekarang",
-    "demoTitle": "Lihat apa yang dimaksud \"cerita interaktif\".",
+    "demoTitle": "Lihat apa yang dimaksud \"cerita interaktif\"",
     "demoStoryTag": "Pahlawan Kesehatan Mental · Bab 1",
     "demoPlayFull": "Mainkan Cerita",
     "demoSpeaker": "Vani",
@@ -851,7 +648,6 @@
     "safety": "Keselamatan",
     "contactUs": "Hubungi Kami",
     "contribute": "Berkontribusi",
-    "forOrganizations": "Untuk Organisasi",
     "supportSenara": "Dukung Senara",
     "startReading": "Mulai Membaca",
     "startReadingDesc": "Temukan cerita interaktif yang sesuai dengan minatmu.",
@@ -905,10 +701,8 @@
     "sortDefault": "Default",
     "sortNewest": "Terbaru",
     "sortOldest": "Terlama",
-    "sortPopular": "Terpopuler",
-    "sortRating": "Rating Tertinggi",
-    "sortDurationAsc": "⏱Durasi: Singkat → Panjang",
-    "sortDurationDesc": "⏱Durasi: Panjang → Singkat",
+    "sortDurationAsc": "Durasi: Singkat → Panjang",
+    "sortDurationDesc": "Durasi: Panjang → Singkat",
     "sortTitleAsc": "Judul: A → Z",
     "sortTitleDesc": "Judul: Z → A",
     "emptyTitle": "Tidak ada cerita ditemukan",
@@ -978,19 +772,9 @@
   },
   "categories": {
     "mind-emotions": "Pikiran & Emosi",
-    "self-awareness-identity": "Kesadaran Diri & Identitas",
     "relationships-social": "Hubungan & Dinamika Sosial",
-    "digital-life-online": "Kehidupan Digital & Identitas Online",
-    "college-work-adulthood": "Kuliah, Kerja & Dewasa Muda",
-    "social-issues": "Isu Sosial",
-    "money-young-adult-life": "Uang & Kehidupan Dewasa Muda",
     "mind-emotions-desc": "Mengelola insecure, anxiety, overthinking, dan loneliness melalui cerita relatable.",
-    "self-awareness-identity-desc": "Memahami boundaries, self-worth, dan authenticity dalam perjalanan diri.",
-    "relationships-social-desc": "Navigasi friendships, toxic people, dating, dan conflict resolution.",
-    "digital-life-online-desc": "Hadapi cyberbullying, filter anxiety, viral pressure, dan online drama.",
-    "college-work-adulthood-desc": "Menghadapi first job, burnout, academic pressure, dan transisi kehidupan.",
-    "social-issues-desc": "Memahami privilege, bullying, inequality, dan societal expectations.",
-    "money-young-adult-life-desc": "Kelola gaji pertama, impulsive buying, dan tekanan overwork-for-money."
+    "relationships-social-desc": "Navigasi friendships, toxic people, dating, dan conflict resolution."
   },
   "story": {
     "playNow": "Mainkan Sekarang →",
@@ -1043,42 +827,6 @@
     "showMore": "Tampilkan lebih banyak",
     "showLess": "Tampilkan lebih sedikit"
   },
-  "tv": {
-    "ageAll": "Semua",
-    "ageKids": "Anak-anak",
-    "ageTeen": "Remaja",
-    "ageYoungAdult": "Dewasa Muda",
-    "kidsMode": "Mode Anak",
-    "exitKidsMode": "Keluar Mode Anak",
-    "continueWatching": "Lanjutkan Nonton",
-    "catAll": "Semua",
-    "catMind": "Pikiran",
-    "catScience": "Sains",
-    "catGrowth": "Pengembangan",
-    "catStories": "Cerita",
-    "searchPlaceholder": "Cari video...",
-    "curatedVideo": "Video edukatif pilihan dari Senara TV",
-    "preparing": "Video sedang disiapkan...",
-    "editorsPick": "Pilihan Tim",
-    "play": "Putar",
-    "watchNow": "Tonton Sekarang",
-    "visitChannel": "Kunjungi Channel",
-    "watchYouTube": "Tonton di YouTube →",
-    "scrollLeft": "Scroll kiri",
-    "scrollRight": "Scroll kanan",
-    "resultsFor": "Hasil untuk",
-    "latestVideos": "Video Terbaru",
-    "noMatch": "Tidak ada video yang cocok. Coba ubah filter atau kata kunci.",
-    "watch": "Tonton",
-    "today": "Hari ini",
-    "yesterday": "Kemarin",
-    "daysAgo": "hari lalu",
-    "weeksAgo": "minggu lalu",
-    "monthsAgo": "bulan lalu",
-    "yearsAgo": "tahun lalu",
-    "loadError": "Gagal memuat video. Periksa koneksi internet dan coba muat ulang halaman.",
-    "reload": "Muat Ulang"
-  },
   "stories": {
     "pahlawan-kesehatan-mental": {
       "title": "Pahlawan Kesehatan Mental",
@@ -1096,26 +844,6 @@
     "teman-baru-di-kelas-8b": {
       "title": "Teman Baru di Kelas 8B",
       "description": "Ikuti Alya, siswa Tuli yang masuk kelas baru, dan Rafi yang belajar menjadi teman yang baik lewat BISINDO."
-    },
-    "jika-maka-maka-jika-debug-hidupku": {
-      "title": "Koding Gak Sesulit Itu, Kok",
-      "description": "Pelajari dasar-dasar pemrograman: if-else, looping, variabel, dan debugging melalui cerita yang relatable."
-    },
-    "digital-literacy-navigator": {
-      "title": "Digital Literacy Navigator",
-      "description": "Ikuti Raka belajar menjelajahi media sosial dengan aman, mengenali berita palsu, menjaga privasi, dan menghadapi cyberbullying."
-    },
-    "dompet-kosong-mimpi-penuh": {
-      "title": "Dompet Kosong, Mimpi Penuh",
-      "description": "Ikuti Sari belajar mengelola uang, membuat anggaran, dan mengambil kendali atas masa depan finansialnya."
-    },
-    "komunikasi-resolusi-konflik": {
-      "title": "Komunikasi & Resolusi Konflik",
-      "description": "Ikuti Dimas menghadapi konflik pertemanan, belajar active listening, dan menemukan kekuatan komunikasi yang damai."
-    },
-    "misi-nol-sampah": {
-      "title": "Misi Nol Sampah",
-      "description": "Ikuti Naya memulai inisiatif zero waste di sekolahnya, mempelajari kerangka 5R, dan menginspirasi orang lain untuk bertindak."
     }
   },
   "about": {
@@ -1172,7 +900,7 @@
     },
     "orgTitle": "Organisasi",
     "orgFoundedP": "Senara didirikan pada tahun 2024 sebagai inisiatif nonprofit untuk membuat pendidikan keterampilan hidup dapat diakses oleh semua orang melalui cerita interaktif. Kami adalah platform terbuka yang digerakkan oleh komunitas, tanpa investor dan tanpa motif profit.",
-    "orgCollabP": "Cerita pertama kami, <em>Pahlawan Kesehatan Mental</em>, dikembangkan bersama <strong>diceritain.id</strong>, platform cerita interaktif yang sudah memiliki 30.000+ pengguna. Kemitraan ini memvalidasi pendekatan kami dan membantu kami menjangkau pembaca sejak hari pertama.",
+    "orgCollabP": "Cerita pertama kami, <strong>Pahlawan Kesehatan Mental</strong>, dikembangkan bersama <strong>diceritain.id</strong>, platform cerita interaktif yang sudah memiliki 30.000+ pengguna. Kemitraan ini memvalidasi pendekatan kami dan membantu kami menjangkau pembaca sejak hari pertama.",
     "orgTechP": "Senara dibangun dengan <strong>Astro</strong>, framework web open-source modern, dan seluruh kode sumber kami terbuka. Tersedia dalam <strong>3 bahasa</strong> (Indonesia, Inggris, Jepang) dan berjalan sebagai situs statis: tanpa server, tanpa database, tanpa pelacakan.",
     "orgAccessibilityP": "Kami mengikuti filosofi aksesibilitas-utama: tidak perlu login, tidak ada paywall, tidak ada pengumpulan data. Platform berfungsi offline melalui service worker dan dirancang ringan untuk koneksi bandwidth rendah.",
     "evidenceTitle": "Bukti & Riset",
@@ -1210,7 +938,7 @@
         "target": "Target: 2025"
       }
     },
-    "storiesNote": "Punya ide cerita? <a href='/contact' style='color: #d97706; text-decoration: underline;'>Hubungi kami</a> atau <a href='/about?tab=contribute' style='color: #d97706; text-decoration: underline;'>bergabung sebagai kontributor</a>.",
+    "storiesNote": "Punya ide cerita? <a href='/contact' style='color: #4F46E5; text-decoration: underline;'>Hubungi kami</a> atau <a href='/about?tab=contribute' style='color: #4F46E5; text-decoration: underline;'>bergabung sebagai kontributor</a>.",
     "statuses": {
       "inProgress": "Dalam Pengerjaan",
       "planned": "Direncanakan",
@@ -1425,7 +1153,7 @@
       "rating": "Rating"
     },
     "saveTip": {
-      "title": "Kamu bisa simpan progress kapan saja!",
+      "title": "Kamu bisa simpan progress kapan saja",
       "desc": "Klik <strong>Menu</strong> di pojok kanan bawah → pilih <strong>\"Save\"</strong>. Untuk lanjutkan, pilih <strong>\"Load\"</strong>."
     },
     "comingSoon": "Segera Hadir",
@@ -1440,7 +1168,7 @@
     "creditsSeries": "Seri",
     "creditsReleaseDate": "Tanggal Rilis",
     "shareStory": "Bagikan Cerita Ini",
-    "linkCopied": "Link berhasil disalin!",
+    "linkCopied": "Link berhasil disalin",
     "pathProgress": "Chapter {order} of {total} • Progress: {completed}/{progressTotal}",
     "features": {
       "voiceActed": "Voice Acted",
@@ -1455,7 +1183,7 @@
     "whyTitle": "Kenapa Kami Membangun Senara?",
     "whyP1": "Kami melihat banyak orang di sekitar kami yang kesulitan memahami topik-topik penting dalam hidup (kesehatan mental, literasi digital, keuangan, dan soft skills), tapi tidak tahu harus mulai dari mana. Informasi yang ada seringkali terasa menggurui, membosankan, atau tidak relevan.",
     "whyP2": "Menurut kami, cara yang lebih baik adalah <strong>lewat cerita</strong>. Cerita yang membuat kita merasa \"itu aku banget\", yang membuat kita berpikir tanpa merasa diceramahi, dan yang bisa diakses siapa saja tanpa harus bayar.",
-    "whyP3": "Senara berangkat dari keyakinan bahwa <em>setiap orang berhak belajar tentang hal-hal penting dalam hidup, dengan cara yang manusiawi dan gratis.</em>",
+    "whyP3": "Senara berangkat dari keyakinan bahwa <strong>setiap orang berhak belajar tentang hal-hal penting dalam hidup, dengan cara yang manusiawi dan gratis.</strong>",
     "coreTitle": "Tim Inti",
     "roleCEO": "CEO & Co-Founder",
     "bioCEO": "Berpengalaman di regulator keuangan dan FMCG multinasional. Co-founder Diceritain (30K+ users). Background psikologi dan product management.",
@@ -1489,7 +1217,7 @@
     "adv4Desc": "Masukan dari pembaca dan pengguna",
     "contribTitle": "Kontributor",
     "contribIntro": "Senara tidak akan ada tanpa bantuan para kontributor yang meluangkan waktu dan keahlian mereka:",
-    "contribBoxTitle": "Terima kasih kepada semua yang sudah berkontribusi!",
+    "contribBoxTitle": "Terima kasih kepada semua yang sudah berkontribusi",
     "contribBoxDesc": "Penulis, ilustrator, editor, penguji, dan semua yang membantu mewujudkan cerita-cerita ini.",
     "roles": {
       "writer": "Penulis",

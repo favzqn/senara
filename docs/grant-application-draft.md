@@ -18,7 +18,7 @@ Indonesia is home to over 65 million young people, yet access to quality life sk
 
 Senara is a free, open-source, nonprofit platform that teaches life skills through interactive visual novel stories. Learners don't just read — they make choices, face consequences, and experience realistic scenarios. There is no sign-up, no payment, no app to install. Users visit senara.id, pick a story, and start learning.
 
-We currently host **6 interactive stories** spanning **5 critical life skill categories**: mental health, financial literacy, digital literacy, communication and conflict resolution, and environmental awareness. Stories are available in **3 languages** (Indonesian, English, Japanese) and have accumulated over **1,250 plays** — organically, with zero marketing budget.
+We currently host **2 interactive stories** spanning **2 critical life skill categories**: mental health literacy and social inclusion. Stories are available in **2 languages** (Indonesian and English) and have grown organically, with zero marketing budget.
 
 Our flagship story, *Mental Health Hero*, is a fully voice-acted, 5-chapter experience created in partnership with **diceritain.id**, where learners follow a character named Vani through anxiety and depression while practicing techniques like box breathing and progressive muscle relaxation. The story covers myth-busting, stigma reduction, and knowing when to seek professional help.
 
@@ -69,7 +69,7 @@ These are not supplementary topics. They are the competencies Indonesian student
 Senara is a free, nonprofit, open-source platform at [senara.id](https://senara.id) that uses visual novel-style interactive stories to teach life skills. Students make choices within realistic scenarios, experience consequences, and develop understanding through engagement rather than memorization.
 
 Key features designed for Indonesian classrooms:
-- **Bahasa Indonesia as the primary language**, with English and Japanese translations available
+- **Bahasa Indonesia as the primary language**, with English translation available
 - **No installation required** — works in any browser on any device
 - **No sign-up or account creation** — students can start immediately
 - **Offline support** via service worker caching — functional in low-connectivity areas

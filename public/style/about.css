@@ -26,7 +26,7 @@ body {
   right: -20%;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, rgba(79, 70, 229, 0.08) 0%, transparent 70%);
+  background: none;
   border-radius: 50%;
 }
 
@@ -37,13 +37,13 @@ body {
   left: -10%;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(249, 115, 22, 0.06) 0%, transparent 70%);
+  background: none;
   border-radius: 50%;
 }
 
 /* Header styling */
 .about-header {
-  background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 55%, #C7D2FE 100%);
+  background: #EEF2FF;
   position: relative;
   overflow: hidden;
 }
@@ -137,8 +137,8 @@ body {
 
 /* Pull quote */
 .pull-quote {
-  background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
-  border-left: 4px solid #F97316;
+  background: #F1F5F9;
+  border-left: 4px solid #C7D2FE;
   padding: 1.5rem 2rem;
   margin: 2rem 0;
   border-radius: 0 12px 12px 0;
@@ -149,7 +149,6 @@ body {
   font-weight: 500;
   color: #1E1B4B;
   margin: 0;
-  font-style: italic;
 }
 
 /* Values bento grid */
@@ -205,7 +204,7 @@ body {
   display: flex;
   gap: 1rem;
   align-items: flex-start;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .value-item:hover {
@@ -251,7 +250,7 @@ body {
 .problem-item h3 {
   font-size: 1rem;
   font-weight: 600;
-  color: #EA580C;
+  color: #4338CA;
   margin-bottom: 0.5rem;
 }
 
@@ -264,7 +263,7 @@ body {
 
 /* Mission box */
 .mission-box {
-  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  background: #ECFDF5;
   border: 2px solid #6ee7b7;
   border-radius: 16px;
   padding: 2rem;
@@ -297,7 +296,7 @@ body {
 
 /* Closing section */
 .closing-section {
-  background: linear-gradient(135deg, #F5F3FF 0%, #EEF2FF 100%);
+  background: #EEF2FF;
   border-radius: 16px;
   padding: 2.5rem;
   text-align: center;
@@ -408,7 +407,7 @@ body {
   border: 1px solid #E0E7FF;
   border-radius: 12px;
   padding: 1.5rem;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .principle-card:hover {
@@ -454,7 +453,7 @@ body {
 .process-number {
   width: 44px;
   height: 44px;
-  background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
+  background: #4F46E5;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -481,8 +480,8 @@ body {
 
 /* Ethics box */
 .ethics-box {
-  background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
-  border-left: 4px solid #F97316;
+  background: #F1F5F9;
+  border-left: 4px solid #C7D2FE;
   border-radius: 0 12px 12px 0;
   padding: 1.5rem 2rem;
   margin: 1.5rem 0;
@@ -550,7 +549,7 @@ body {
 }
 
 .mission-box-team {
-  background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+  background: #F1F5F9;
   border-radius: 20px;
   padding: 2rem 2.5rem;
   margin-bottom: 3rem;
@@ -589,20 +588,19 @@ body {
   border-radius: 16px;
   padding: 1.75rem;
   text-align: center;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .team-card:hover {
         border-color: #C7D2FE;
   box-shadow: 0 8px 24px rgba(79, 70, 229, 0.12);
-  transform: translateY(-3px);
 }
 
 .team-avatar {
   width: 80px;
   height: 80px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
+  background: #4F46E5;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -620,9 +618,7 @@ body {
 .team-role {
   font-size: 0.85rem;
   font-weight: 600;
-  color: #F97316;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  color: #4F46E5;
   margin-bottom: 0.75rem;
 }
 
@@ -649,7 +645,7 @@ body {
   text-decoration: none;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .team-linkedin:focus-visible {
@@ -687,7 +683,6 @@ body {
 }
 
 .story-box em {
-  font-style: italic;
   color: #4F46E5;
 }
 
@@ -700,16 +695,15 @@ body {
 }
 
 .advisor-card-new {
-  background: linear-gradient(135deg, #EEF2FF 0%, #F5F3FF 100%);
+  background: #EEF2FF;
   border: 1px solid #E0E7FF;
   border-radius: 16px;
   padding: 1.5rem 1rem;
   text-align: center;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .advisor-card-new:hover {
-  transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(251, 191, 36, 0.15);
 }
 
@@ -789,7 +783,7 @@ body {
 
 /* CTA section */
 .cta-section {
-  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  background: #ECFDF5;
   border: 2px solid #6ee7b7;
   border-radius: 20px;
   padding: 2.5rem;
@@ -817,18 +811,17 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  background: #4F46E5;
   color: white;
   padding: 0.875rem 1.75rem;
   border-radius: 10px;
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .cta-btn:hover {
-  transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(5, 150, 105, 0.3);
 }
 
@@ -931,7 +924,7 @@ body {
   border: 1px solid #E0E7FF;
   border-radius: 16px;
   padding: 1.5rem;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .roadmap-card:hover {
@@ -1050,7 +1043,7 @@ body {
 
 /* Feedback section */
 .feedback-section {
-  background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+  background: #F1F5F9;
   border-radius: 20px;
   padding: 2rem;
   text-align: center;
@@ -1075,18 +1068,17 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: linear-gradient(135deg, #1E1B4B 0%, #4338CA 100%);
+  background: #312E81;
   color: white;
   padding: 0.875rem 1.5rem;
   border-radius: 10px;
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .feedback-btn:hover {
-  transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(30, 27, 75, 0.25);
 }
 
@@ -1125,13 +1117,12 @@ body {
   border: 1px solid #E0E7FF;
   border-radius: 16px;
   padding: 1.25rem;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .role-card:hover {
   border-color: #C7D2FE;
   box-shadow: 0 6px 20px rgba(79, 70, 229, 0.12);
-  transform: translateY(-2px);
 }
 
 .role-icon {
@@ -1209,7 +1200,7 @@ body {
 .step-number {
   width: 40px;
   height: 40px;
-  background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
+  background: #4F46E5;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -1243,7 +1234,7 @@ body {
 }
 
 .benefit-item {
-  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  background: #ECFDF5;
   border-radius: 12px;
   padding: 1.25rem;
   text-align: center;
@@ -1290,7 +1281,7 @@ body {
 
 /* CTA section (contribute) */
 .cta-contribute {
-  background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+  background: #F1F5F9;
   border-radius: 20px;
   padding: 2.5rem;
   text-align: center;
@@ -1329,7 +1320,7 @@ body {
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .cta-btn-main:focus-visible {
@@ -1338,12 +1329,11 @@ body {
 }
 
 .cta-btn-primary {
-  background: linear-gradient(135deg, #1E1B4B 0%, #4338CA 100%);
+  background: #312E81;
   color: white;
 }
 
 .cta-btn-primary:hover {
-  transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(30, 27, 75, 0.25);
 }
 
@@ -1370,7 +1360,7 @@ body {
 
 /* Partnership section */
 .partnership-section {
-  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  background: #F0FDF4;
   border: 2px solid #86efac;
   border-radius: 20px;
   padding: 2rem;
@@ -1404,7 +1394,7 @@ body {
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .partnership-section a:focus-visible {
@@ -1414,7 +1404,6 @@ body {
 
 .partnership-section a:hover {
   background: #15803d;
-  transform: translateY(-1px);
 }
 
 /* Section nav tabs */
@@ -1445,11 +1434,11 @@ body {
   color: #4338CA;
   cursor: pointer;
   border-bottom: 3px solid transparent;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
   white-space: nowrap;
 }
 .section-tab:hover { color: #4F46E5; }
-.section-tab.active { color: #4F46E5; border-bottom-color: #F97316; }
+.section-tab.active { color: #4F46E5; border-bottom-color: #4F46E5; }
 .about-section-content { display: none; }
 .about-section-content.active { display: block; }
 .dark .section-nav { background: rgba(15, 23, 42, 0.95); border-bottom-color: rgba(79, 70, 229, 0.2); }
@@ -1542,7 +1531,7 @@ body {
   border: 1px solid #E0E7FF;
   border-radius: 12px;
   padding: 1.5rem;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .evidence-card:hover {

@@ -1,17 +1,15 @@
 import idData from '../i18n/id.json';
 import enData from '../i18n/en.json';
-import jaData from '../i18n/ja.json';
 
-export type Language = 'id' | 'en' | 'ja';
+export type Language = 'id' | 'en';
 
-const SUPPORTED_LANGUAGES: Language[] = ['id', 'en', 'ja'];
+const SUPPORTED_LANGUAGES: Language[] = ['id', 'en'];
 const DEFAULT_LANGUAGE: Language = 'id';
 const STORAGE_KEY = 'senara_language';
 
 const translations: Record<Language, Record<string, unknown>> = {
   id: idData as Record<string, unknown>,
   en: enData as Record<string, unknown>,
-  ja: jaData as Record<string, unknown>,
 };
 
 let currentLanguage: Language = DEFAULT_LANGUAGE;
@@ -30,7 +28,6 @@ function getStoredLanguage(): Language {
 function detectLanguage(): Language {
   const bl = (navigator.language || '').toLowerCase();
   if (bl.startsWith('id')) return 'id';
-  if (bl.startsWith('ja')) return 'ja';
   return 'en';
 }
 

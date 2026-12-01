@@ -109,7 +109,6 @@ function renderStory(story: Story): void {
   const hasSecretAccess: boolean = !!expectedSecret && urlSecret === expectedSecret;
   const isComingSoon: boolean = story.status === 'coming-soon' && !hasSecretAccess;
   const category = story.category ? getCategoryById(story.category) : undefined;
-  const rating: number = story.rating || 0;
   const backLink = '/collection';
   const storyTitle: string = t(`stories.${story.id}.title`) !== `stories.${story.id}.title` ? t(`stories.${story.id}.title`) : story.title;
   const storyDesc: string = t(`stories.${story.id}.description`) !== `stories.${story.id}.description` ? t(`stories.${story.id}.description`) : story.description;
@@ -197,7 +196,7 @@ function renderStory(story: Story): void {
             </div>`;
           })() : ''}
 
-          <div class="grid grid-cols-4 gap-2 sm:gap-3 mb-4 sm:mb-8">
+          <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-4 sm:mb-8">
             <div class="story-stat">
               <div class="story-stat-value">${ICONS.clock} ${story.duration}</div>
               <div class="story-stat-label">${t('storyPage.stats.minutes', 'Minutes')}</div>
@@ -209,10 +208,6 @@ function renderStory(story: Story): void {
             <div class="story-stat">
               <div class="story-stat-value">${story.age}</div>
               <div class="story-stat-label">${t('storyPage.stats.age', 'Age')}</div>
-            </div>
-            <div class="story-stat">
-              <div class="story-stat-value story-star-filled">${rating.toFixed(1)}</div>
-              <div class="story-stat-label">${t('storyPage.stats.rating', 'Rating')}</div>
             </div>
           </div>
 

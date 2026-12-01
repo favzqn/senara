@@ -9,8 +9,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "fetch:videos": "npx tsx src/scripts/fetch-videos.ts",
-    "build": "npm run fetch:videos && npm run build:css && astro build",
+    "build": "npm run build:css && astro build",
     "build:css": "tailwindcss -i style/tailwind-input.css -o public/style/tailwind.min.css --minify",
     "watch:css": "tailwindcss -i style/tailwind-input.css -o public/style/tailwind.min.css --watch",
     "preview": "astro preview",

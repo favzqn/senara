@@ -13,7 +13,7 @@ taught you something).
 
 - **Report bugs** via issues. Include what you expected and what happened.
 - **Review stories**: clarity, accuracy, sensitivity for the target audience.
-- **Translate**: currently Indonesian (default), English, Japanese.
+- ****Translate**: currently Indonesian (default) and English.
 - **Write a story**: see below. The format is simple and AI-assisted drafting
   is fine; human review of the script is what matters.
 - **Code**: fixes and accessibility improvements, ideally discussed in an
@@ -93,7 +93,6 @@ Register the story in `src/data/stories.ts`:
 Title/description strings go in all 3 locale files:
 - `src/i18n/id.json`
 - `src/i18n/en.json`
-- `src/i18n/ja.json`
 
 ## Code Style
 

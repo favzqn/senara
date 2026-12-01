@@ -47,12 +47,15 @@ const {
   <link rel="stylesheet" href="/style/tailwind.min.css">
   <link rel="stylesheet" href="/style/home.css">
   <link rel="stylesheet" href="/style/performance.css">
-  <link rel="stylesheet" href="/style/dark-mode.css">
   <link rel="stylesheet" href="/style/pages.css">
 
   <link rel="manifest" href="/manifest.json">
 
   <slot name="styles" />
+
+  <!-- Dark theme loads last so html.dark rules win on specificity alone;
+       no !important needed. Must stay after every page stylesheet. -->
+  <link rel="stylesheet" href="/style/dark-mode.css">
 
   <script is:inline>
     (function () {

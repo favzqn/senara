@@ -17,13 +17,8 @@ Senara is a free, open-source platform for learning through interactive visual n
 |-------|-------|----------|--------|
 | [Mental Health Hero](https://senara.id/story/?id=pahlawan-kesehatan-mental) | Mental health literacy | 5 | Published (voice acted) |
 | [New Friend in Class 8B](https://senara.id/story/?id=teman-baru-di-kelas-8b) | Social skills / BISINDO | 8 | Coming soon |
-| [Digital Literacy Navigator](https://senara.id/story/?id=digital-literacy-navigator) | Online safety | 2 | Coming soon |
-| [Empty Wallet, Full Dreams](https://senara.id/story/?id=dompet-kosong-mimpi-penuh) | Financial literacy | 2 | Coming soon |
-| [Communication & Conflict](https://senara.id/story/?id=komunikasi-resolusi-konflik) | Conflict resolution | 2 | Coming soon |
-| [Zero Waste Mission](https://senara.id/story/?id=misi-nol-sampah) | Environmental awareness | 2 | Coming soon |
 
-Target is 5 chapters per story. Chapters 3-5 for the four stub stories are
-the current focus: see [docs/ROADMAP.md](docs/ROADMAP.md).
+Target is 5 chapters per story. See [docs/ROADMAP.md](docs/ROADMAP.md) for the roadmap.
 
 ## Pages
 
@@ -32,7 +27,6 @@ the current focus: see [docs/ROADMAP.md](docs/ROADMAP.md).
 | [Home](https://senara.id/) | Landing page with interactive VN demo |
 | [Collection](https://senara.id/collection) | Story browser with filters, search, sort |
 | [About](https://senara.id/about) | Our story, approach, contribute |
-| [TV](https://senara.id/tv) | Curated educational YouTube channels |
 | [FAQ](https://senara.id/faq) | Frequently asked questions |
 | [Safety](https://senara.id/safety) | Mental health resources & hotlines |
 | [Donate](https://senara.id/donate) | Donation transparency |
@@ -42,7 +36,6 @@ the current focus: see [docs/ROADMAP.md](docs/ROADMAP.md).
 
 - **Indonesian** (default): `?lang=id`
 - **English**: `?lang=en`
-- **Japanese**: `?lang=ja`
 
 ## Tech Stack
 
@@ -108,12 +101,12 @@ npm run build
 ```
 senara/
 ├── src/
-│   ├── pages/              # 14 Astro pages
+│   ├── pages/              # 12 Astro pages
 │   ├── components/         # Navbar, Footer, SEO
 │   ├── scripts/            # Client-side TypeScript
 │   ├── styles/             # CSS (10 files)
 │   ├── data/               # Story/category/channel data
-│   ├── i18n/               # Translations (id, en, ja)
+│   ├── i18n/               # Translations (id, en)
 │   └── layouts/            # BaseLayout.astro
 │
 ├── public/

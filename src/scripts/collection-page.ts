@@ -185,10 +185,6 @@ function sortStories(stories: Story[], sortBy: string): Story[] {
       return sorted.sort((a, b) => new Date(b.releaseDate).getTime() - new Date(a.releaseDate).getTime());
     case 'oldest':
       return sorted.sort((a, b) => new Date(a.releaseDate).getTime() - new Date(b.releaseDate).getTime());
-    case 'popular':
-      return sorted.sort((a, b) => (b.plays || 0) - (a.plays || 0));
-    case 'rating':
-      return sorted.sort((a, b) => (b.rating || 0) - (a.rating || 0));
     case 'duration-asc':
       return sorted.sort((a, b) => a.duration - b.duration);
     case 'duration-desc':

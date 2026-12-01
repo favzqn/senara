@@ -29,7 +29,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <section class="page-header py-16 px-4">
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="flex items-center gap-3 mb-4">
-        <h1 class="text-4xl md:text-5xl font-bold" data-i18n="collection.title">Story Collection</h1>
+        <h1 class="text-4xl md:text-5xl font-semibold" data-i18n="collection.title">Story Collection</h1>
       </div>
       <p class="text-lg text-[#64748B] max-w-2xl" data-i18n="collection.subtitle">
         Find the right story for you. Each one is designed to teach something meaningful through an experience you won't forget.
@@ -65,7 +65,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <span data-i18n="collection.filterToggle">Filter & Sort</span>
         </span>
         <span class="flex items-center gap-3">
-          <span id="activeFilterCount" class="hidden filter-badge px-2.5 py-1 text-white text-xs font-bold rounded-full" aria-label="Active filters count">0</span>
+          <span id="activeFilterCount" class="hidden filter-badge px-2.5 py-1 text-white text-xs font-semibold rounded-full" aria-label="Active filters count">0</span>
           <span id="filterToggleIcon" class="text-[#6366F1] transition-transform duration-300">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
@@ -199,7 +199,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <div class="grid-header flex flex-wrap items-center justify-between gap-4 mb-6">
             <div class="flex items-center gap-2">
               <p class="text-sm text-[#64748B]">
-                <span data-i18n="collection.resultsPrefix">Showing</span> <span id="resultsCountTop" class="font-bold text-[#0F172A]">0</span> <span data-i18n="collection.storiesFound">stories</span>
+                <span data-i18n="collection.resultsPrefix">Showing</span> <span id="resultsCountTop" class="font-semibold text-[#0F172A]">0</span> <span data-i18n="collection.storiesFound">stories</span>
               </p>
             </div>
             <div class="flex items-center gap-3">
@@ -212,8 +212,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
                 <option value="default" data-i18n="collection.sortDefault">Default</option>
                 <option value="newest" data-i18n="collection.sortNewest">Newest</option>
                 <option value="oldest" data-i18n="collection.sortOldest">Oldest</option>
-                <option value="popular" data-i18n="collection.sortPopular">Most Popular</option>
-                <option value="rating" data-i18n="collection.sortRating">Highest Rated</option>
                 <option value="duration-asc" data-i18n="collection.sortDurationAsc">Duration: Short to Long</option>
                 <option value="duration-desc" data-i18n="collection.sortDurationDesc">Duration: Long to Short</option>
                 <option value="title-asc" data-i18n="collection.sortTitleAsc">Title: A to Z</option>
